@@ -5,7 +5,7 @@
 
 [app]
 
-android.build_tools_version = 34.0.0
+#android.build_tools_version = 34.0.0
 
 # (str) Title of your application
 title = gta6 scanner
@@ -110,16 +110,16 @@ fullscreen = 0
 #android.features = android.hardware.usb.host
 
 # (int) Target Android API, should be as high as possible.
-#android.api = 33
+#android.api = 34
 
 # (int) Minimum API your APK / AAB will support.
-#android.minapi = 24
+#android.minapi = 21
 
 # (int) Android SDK version to use
 #android.sdk = 20
 
 # (str) Android NDK version to use
-#android.ndk = 23b
+#android.ndk = 25b
 
 # (int) Android NDK API to use. This is the minimum API your app will support, it should usually match android.minapi.
 #android.ndk_api = 21
