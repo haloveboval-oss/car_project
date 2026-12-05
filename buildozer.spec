@@ -5,7 +5,7 @@
 
 [app]
 
-#android.build_tools_version = 34.0.0
+android.build_tools_version = 34.0.0
 
 # (str) Title of your application
 title = gta6 scanner
