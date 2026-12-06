@@ -31,9 +31,15 @@ jobs:
 
       - name: Install Buildozer and Cython
         run: |
-          pip install --upgrade pip
+          python -m pip install "pip==24.3.1"
           pip install cython==0.29.36
-          pip install git+https://github.com/kivy/buildozer
+          pip install git+https://github.com/kivy/buildozer.git
+          
+          echo "VIRTUALENV_PIP=24.3.1" >> $GITHUB_ENV
+        
+          
+          
+        
           
       - name: Fix Buildozer rc build-tools bug
         run: |
