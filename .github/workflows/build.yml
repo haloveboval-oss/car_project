@@ -41,9 +41,13 @@ jobs:
       - name: Build with Buildozer
         run: |
           yes | buildozer android debug || true
-          yes | ~/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager "build-tools;34.0.0"
-          cp -r ~/.buildozer/android/platform/android-sdk/build-tools/34.0.0 ~/.buildozer/android/platform/android-sdk/build-tools/38.0.0rc1
+          SDK_DIR=$(find /home/runner -name "android-sdk" -type d 2>/dev/null | head -n 1)
+          yes | "$SDK_DIR/tools/bin/sdkmanager" --sdk_root="$SDK_DIR" "build-tools;34.0.0"
+          cp -r "$SDK_DIR/build-tools/34.0.0" "$SDK_DIR/build-tools/38.0.0rc1"
           yes | buildozer android debug
+        
+          
+          
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
