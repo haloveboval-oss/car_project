@@ -35,7 +35,10 @@ jobs:
           pip install cython==0.29.36
           pip install git+https://github.com/kivy/buildozer
           
-      
+      - name: Fix Buildozer rc build-tools bug
+        run: |
+          TARGET_FILE=$(python -c "import buildozer.targets.android as a; print(a.__file__)")
+          sed -i "s/if not line.strip().startswith('build-tools;'):/if not line.strip().startswith('build-tools;') or 'rc' in line:/g" "$TARGET_FILE"
         
           
       - name: Build with Buildozer
