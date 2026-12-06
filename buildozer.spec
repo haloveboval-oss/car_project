@@ -5,7 +5,7 @@
 
 [app]
 
-android.build_tools_version = 34.0.0
+
 
 # (str) Title of your application
 title = gta6 scanner
@@ -117,6 +117,7 @@ fullscreen = 0
 
 # (int) Android SDK version to use
 #android.sdk = 20
+android.build_tools_version = 34.0.0
 
 # (str) Android NDK version to use
 #android.ndk = 25b
